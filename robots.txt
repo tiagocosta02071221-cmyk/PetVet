@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Atualize a URL abaixo quando o domínio próprio estiver ativo
+Sitemap: https://petvetbauru.com.br/sitemap.xml

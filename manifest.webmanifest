@@ -1,0 +1,16 @@
+{
+  "name": "PetVet Bauru — Clínica Veterinária",
+  "short_name": "PetVet Bauru",
+  "description": "Atendimento veterinário com destaque em dermatologia veterinária em Bauru.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FCFBF8",
+  "theme_color": "#18342A",
+  "icons": [
+    {
+      "src": "/assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
